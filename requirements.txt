@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+yfinance
+pandas
+numpy
+pandas-ta
+requests
+mcp
+scipy
+sqlite-utils
+python-dotenv
